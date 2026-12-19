@@ -1,14 +1,14 @@
 {
- "ts": 1797558923,
- "time": "2026-12-18 01:55:23 UTC",
+ "ts": 1797645090,
+ "time": "2026-12-19 01:51:30 UTC",
  "nodes": [
   {
    "name": "🇯🇵 免费-日本1-Ver.7",
    "type": "vmess",
-   "server": "b7cpt9q-g03.jp01-nn-vm0.entry.fr0528.art",
+   "server": "ybyg814-g03.jp01-nn-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "3.112.97.216",
+   "ip": "3.113.244.253",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -16,7 +16,7 @@
   {
    "name": "🇯🇵 免费-日本2-Ver.8",
    "type": "vmess",
-   "server": "bb1ah9q-g03.jp02-e3-vm0.entry.fr0528.art",
+   "server": "y2cg11q-g03.jp02-e3-vm0.entry.fr0528.art",
    "port": 11775,
    "tls": false,
    "ip": "3.112.75.58",
@@ -27,7 +27,7 @@
   {
    "name": "🇯🇵 免费-日本3-Ver.7",
    "type": "vmess",
-   "server": "yccp11g-g03.jp03-j7-vm0.entry.fr0528.art",
+   "server": "bcyah9q-g03.jp03-j7-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
    "ip": "13.192.206.104",
@@ -38,10 +38,10 @@
   {
    "name": "🇯🇵 免费-日本4-Ver.8",
    "type": "vmess",
-   "server": "y76g894-g03.jp04-1d-vm0.entry.fr0528.art",
+   "server": "ybyg8d4-g03.jp04-1d-vm0.entry.fr0528.art",
    "port": 446,
    "tls": false,
-   "ip": "35.75.17.33",
+   "ip": "13.196.171.199",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -49,22 +49,18 @@
   {
    "name": "🇯🇵 免费-日本5-Ver.9",
    "type": "vmess",
-   "server": "ycya194-g03.jp05-h6-vm0.entry.fr0528.art",
+   "server": "5ccp19g-g03.jp05-h6-vm0.entry.fr0528.art",
    "port": 46484,
    "tls": false,
-   "ip": "43.206.91.42",
-   "tcp": true,
-   "why": "open",
-   "delay": 233,
-   "exitIp": "43.206.91.42",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "43.206.161.205",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本6-Ver.8",
    "type": "vmess",
-   "server": "521ah9g-g03.jp06-jz-vm0.entry.fr0528.art",
+   "server": "yb1g1d4-g03.jp06-jz-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": true,
    "ip": "13.231.250.63",
@@ -75,7 +71,7 @@
   {
    "name": "🇯🇵 免费-日本7-Ver.2",
    "type": "vmess",
-   "server": "5c1gh14-g03.jp07-sh-vm0.entry.fr0528.art",
+   "server": "bcyp1d4-g03.jp07-sh-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": false,
    "ip": "35.77.54.251",
@@ -86,9 +82,7 @@
  ],
  "subErrors": [],
  "notify": {
-  "sig": [
-   "🇯🇵 免费-日本5-Ver.9|ycya194-g03.jp05-h6-vm0.entry.fr0528.art:46484"
-  ],
-  "ts": 1797558923
+  "sig": [],
+  "ts": 1797645090
  }
 }
