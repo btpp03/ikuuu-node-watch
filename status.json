@@ -1,119 +1,94 @@
 {
- "ts": 1797730774,
- "time": "2026-12-20 01:39:34 UTC",
+ "ts": 1797817643,
+ "time": "2026-12-21 01:47:23 UTC",
  "nodes": [
   {
    "name": "🇯🇵 免费-日本1-Ver.7",
    "type": "vmess",
-   "server": "b26g894-g03.jp01-nn-vm0.entry.fr0528.art",
+   "server": "yc6gtdg-g03.jp01-nn-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "18.177.155.156",
-   "tcp": true,
-   "why": "open",
-   "delay": 489,
-   "exitIp": "18.177.155.156",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "35.78.222.136",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本2-Ver.8",
    "type": "vmess",
-   "server": "bbcahdq-g03.jp02-e3-vm0.entry.fr0528.art",
+   "server": "yc1atdq-g03.jp02-e3-vm0.entry.fr0528.art",
    "port": 11775,
    "tls": false,
-   "ip": "13.193.179.32",
-   "tcp": true,
-   "why": "open",
-   "delay": 378,
-   "exitIp": "13.193.179.32",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com",
-   "alive": true
+   "ip": "35.76.123.81",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本3-Ver.7",
    "type": "vmess",
-   "server": "5c1at1g-g03.jp03-j7-vm0.entry.fr0528.art",
+   "server": "52ya894-g03.jp03-j7-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "3.115.105.153",
-   "tcp": true,
-   "why": "open",
-   "delay": 527,
-   "exitIp": "3.115.105.153",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon Technologies Inc.",
-   "alive": true
+   "ip": "13.196.172.40",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本4-Ver.8",
    "type": "vmess",
-   "server": "52yg894-g03.jp04-1d-vm0.entry.fr0528.art",
+   "server": "5ccp19g-g03.jp04-1d-vm0.entry.fr0528.art",
    "port": 446,
    "tls": false,
-   "ip": "18.181.235.188",
-   "tcp": true,
-   "why": "open",
-   "delay": 314,
-   "exitIp": "18.181.235.188",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "35.77.20.51",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本5-Ver.9",
    "type": "vmess",
-   "server": "yb6ph9g-g03.jp05-h6-vm0.entry.fr0528.art",
+   "server": "b7ypt1g-g03.jp05-h6-vm0.entry.fr0528.art",
    "port": 46484,
    "tls": false,
-   "ip": "18.181.232.21",
-   "tcp": true,
-   "why": "open",
-   "delay": 309,
-   "exitIp": "18.181.232.21",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "43.206.92.95",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本6-Ver.8",
    "type": "vmess",
-   "server": "bc1g19q-g03.jp06-jz-vm0.entry.fr0528.art",
+   "server": "ybca194-g03.jp06-jz-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": true,
-   "ip": "35.73.127.83",
-   "tcp": true,
-   "why": "open",
-   "delay": 460,
-   "exitIp": "35.73.127.83",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "18.179.56.18",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本7-Ver.2",
    "type": "vmess",
-   "server": "bbcgh9g-g03.jp07-sh-vm0.entry.fr0528.art",
+   "server": "yc1atdq-g03.jp07-sh-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": false,
-   "ip": "35.77.5.46",
-   "tcp": false,
-   "why": "timeout",
-   "alive": false
+   "ip": "57.183.21.189",
+   "tcp": true,
+   "why": "open",
+   "delay": 269,
+   "exitIp": "57.183.21.189",
+   "exitGeo": "Japan/Tokyo",
+   "exitIsp": "Amazon.com, Inc.",
+   "alive": true
   }
  ],
  "subErrors": [],
  "notify": {
   "sig": [
-   "🇯🇵 免费-日本1-Ver.7|b26g894-g03.jp01-nn-vm0.entry.fr0528.art:21583",
-   "🇯🇵 免费-日本2-Ver.8|bbcahdq-g03.jp02-e3-vm0.entry.fr0528.art:11775",
-   "🇯🇵 免费-日本3-Ver.7|5c1at1g-g03.jp03-j7-vm0.entry.fr0528.art:21583",
-   "🇯🇵 免费-日本4-Ver.8|52yg894-g03.jp04-1d-vm0.entry.fr0528.art:446",
-   "🇯🇵 免费-日本5-Ver.9|yb6ph9g-g03.jp05-h6-vm0.entry.fr0528.art:46484",
-   "🇯🇵 免费-日本6-Ver.8|bc1g19q-g03.jp06-jz-vm0.entry.fr0528.art:28785"
+   "🇯🇵 免费-日本7-Ver.2|yc1atdq-g03.jp07-sh-vm0.entry.fr0528.art:28785"
   ],
-  "ts": 1797730774
+  "ts": 1797817643
  }
 }
