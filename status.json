@@ -1,14 +1,14 @@
 {
- "ts": 1798253008,
- "time": "2026-12-26 02:43:28 UTC",
+ "ts": 1798337554,
+ "time": "2026-12-27 02:12:34 UTC",
  "nodes": [
   {
    "name": "🇯🇵 免费-日本1-Ver.7",
    "type": "vmess",
-   "server": "571g894-g03.jp01-nn-vm0.entry.fr0528.art",
+   "server": "b2catdq-g03.jp01-nn-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "43.207.99.239",
+   "ip": "18.179.94.158",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -16,7 +16,7 @@
   {
    "name": "🇯🇵 免费-日本2-Ver.8",
    "type": "vmess",
-   "server": "5c1gh9q-g03.jp02-e3-vm0.entry.fr0528.art",
+   "server": "5ccah9q-g03.jp02-e3-vm0.entry.fr0528.art",
    "port": 11775,
    "tls": false,
    "ip": "35.78.227.40",
@@ -27,7 +27,7 @@
   {
    "name": "🇯🇵 免费-日本3-Ver.7",
    "type": "vmess",
-   "server": "bbygh9g-g03.jp03-j7-vm0.entry.fr0528.art",
+   "server": "526a81q-g03.jp03-j7-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
    "ip": "35.78.246.177",
@@ -38,7 +38,7 @@
   {
    "name": "🇯🇵 免费-日本4-Ver.8",
    "type": "vmess",
-   "server": "yc6ph9g-g03.jp04-1d-vm0.entry.fr0528.art",
+   "server": "yb6phd4-g03.jp04-1d-vm0.entry.fr0528.art",
    "port": 446,
    "tls": false,
    "ip": "13.196.183.43",
@@ -49,10 +49,10 @@
   {
    "name": "🇯🇵 免费-日本5-Ver.9",
    "type": "vmess",
-   "server": "b7cgh14-g03.jp05-h6-vm0.entry.fr0528.art",
+   "server": "5b1a1d4-g03.jp05-h6-vm0.entry.fr0528.art",
    "port": 46484,
    "tls": false,
-   "ip": "35.76.125.117",
+   "ip": "43.206.133.242",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -60,10 +60,10 @@
   {
    "name": "🇯🇵 免费-日本6-Ver.8",
    "type": "vmess",
-   "server": "5bygh9q-g03.jp06-jz-vm0.entry.fr0528.art",
+   "server": "y76ghd4-g03.jp06-jz-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": true,
-   "ip": "16.76.162.78",
+   "ip": "3.113.34.216",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -71,7 +71,7 @@
   {
    "name": "🇯🇵 免费-日本7-Ver.2",
    "type": "vmess",
-   "server": "bc6gh9g-g03.jp07-sh-vm0.entry.fr0528.art",
+   "server": "y2cg19q-g03.jp07-sh-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": false,
    "ip": "43.206.145.177",
