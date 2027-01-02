@@ -1,14 +1,14 @@
 {
- "ts": 1798774178,
- "time": "2027-01-01 03:29:38 UTC",
+ "ts": 1798859000,
+ "time": "2027-01-02 03:03:20 UTC",
  "nodes": [
   {
    "name": "🇯🇵 免费-日本1-Ver.7",
    "type": "vmess",
-   "server": "5bcgt1g-g03.jp01-nn-vm0.entry.fr0528.art",
+   "server": "bc1phdg-g03.jp01-nn-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "35.77.12.171",
+   "ip": "43.207.234.217",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -16,10 +16,10 @@
   {
    "name": "🇯🇵 免费-日本2-Ver.8",
    "type": "vmess",
-   "server": "y2ya8dq-g03.jp02-e3-vm0.entry.fr0528.art",
+   "server": "5c1a1dg-g03.jp02-e3-vm0.entry.fr0528.art",
    "port": 11775,
    "tls": false,
-   "ip": "35.72.34.72",
+   "ip": "57.182.252.254",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -27,85 +27,54 @@
   {
    "name": "🇯🇵 免费-日本3-Ver.7",
    "type": "vmess",
-   "server": "5b6g814-g03.jp03-j7-vm0.entry.fr0528.art",
+   "server": "5c1at9q-g03.jp03-j7-vm0.entry.fr0528.art",
    "port": 21583,
    "tls": true,
-   "ip": "57.181.171.174",
-   "tcp": true,
-   "why": "open",
-   "delay": 343,
-   "exitIp": "57.181.171.174",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "35.75.15.43",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本4-Ver.8",
    "type": "vmess",
-   "server": "b21atdq-g03.jp04-1d-vm0.entry.fr0528.art",
+   "server": "ybyph1g-g03.jp04-1d-vm0.entry.fr0528.art",
    "port": 446,
    "tls": false,
-   "ip": "35.74.62.241",
-   "tcp": true,
-   "why": "open",
-   "delay": 320,
-   "exitIp": "35.74.62.241",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "13.196.179.221",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本5-Ver.9",
    "type": "vmess",
-   "server": "bccghdq-g03.jp05-h6-vm0.entry.fr0528.art",
+   "server": "bcyg894-g03.jp05-h6-vm0.entry.fr0528.art",
    "port": 46484,
    "tls": false,
-   "ip": "13.230.28.65",
-   "tcp": true,
-   "why": "open",
-   "delay": 224,
-   "exitIp": "13.230.28.65",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "13.231.250.22",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本6-Ver.8",
    "type": "vmess",
-   "server": "52ya1dq-g03.jp06-jz-vm0.entry.fr0528.art",
+   "server": "b21p114-g03.jp06-jz-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": true,
-   "ip": "43.206.131.184",
-   "tcp": true,
-   "why": "open",
-   "delay": 335,
-   "exitIp": "43.206.131.184",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
+   "ip": "35.77.9.235",
+   "tcp": false,
+   "why": "timeout",
+   "alive": false
   },
   {
    "name": "🇯🇵 免费-日本7-Ver.2",
    "type": "vmess",
-   "server": "b7yg11g-g03.jp07-sh-vm0.entry.fr0528.art",
+   "server": "5cyphd4-g03.jp07-sh-vm0.entry.fr0528.art",
    "port": 28785,
    "tls": false,
-   "ip": "35.74.65.120",
-   "tcp": true,
-   "why": "open",
-   "delay": 226,
-   "exitIp": "35.74.65.120",
-   "exitGeo": "Japan/Tokyo",
-   "exitIsp": "Amazon.com, Inc.",
-   "alive": true
-  },
-  {
-   "name": "免费-日本2-Ver.8",
-   "type": "vmess",
-   "server": "5b6at94-g03.jp02-e3-vm0.entry.fr0528.art",
-   "port": 11775,
-   "tls": false,
-   "ip": "13.196.166.68",
+   "ip": "13.192.212.50",
    "tcp": false,
    "why": "timeout",
    "alive": false
@@ -113,13 +82,7 @@
  ],
  "subErrors": [],
  "notify": {
-  "sig": [
-   "🇯🇵 免费-日本3-Ver.7|5b6g814-g03.jp03-j7-vm0.entry.fr0528.art:21583",
-   "🇯🇵 免费-日本4-Ver.8|b21atdq-g03.jp04-1d-vm0.entry.fr0528.art:446",
-   "🇯🇵 免费-日本5-Ver.9|bccghdq-g03.jp05-h6-vm0.entry.fr0528.art:46484",
-   "🇯🇵 免费-日本6-Ver.8|52ya1dq-g03.jp06-jz-vm0.entry.fr0528.art:28785",
-   "🇯🇵 免费-日本7-Ver.2|b7yg11g-g03.jp07-sh-vm0.entry.fr0528.art:28785"
-  ],
-  "ts": 1798774178
+  "sig": [],
+  "ts": 1798859000
  }
 }
